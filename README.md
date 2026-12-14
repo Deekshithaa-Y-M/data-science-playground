@@ -17,6 +17,7 @@ Welcome to my evolving journey through the world of Data Science! This repositor
 | **[Data Engineering](./Data-Engineering/)** | *Data Engineering Principles* | Python, SQL |
 | **[Database Systems](./Database-Systems/)** | *Database Management Academic Programs* | SQL |
 | **[Machine Learning Lab](./Machine-Learning-Lab/)** | *Lab Programs from College - ML* | Scikit-Learn |
+| **[Big Data Analytics Lab](./BDA-Lab/)** | *Big Data Analytics Lab Programs from College* | Hadoop, MongoDB, Cassandra, Hive, PySpark |
 
 
 ---

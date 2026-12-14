@@ -1,0 +1,5 @@
+1,aadhi,current,peelamedu,35000.0
+2,kaviya,saving,Rkpuram,20000.0
+3,janani,fixed,ganapathy,21000.0
+4,anu,fixed,peelamedu,35000.0
+5,harini,saving,townhall,29000.0
