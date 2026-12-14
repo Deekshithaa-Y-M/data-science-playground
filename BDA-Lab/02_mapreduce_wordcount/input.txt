@@ -1,0 +1,4 @@
+hello world
+hello hadoop
+hadoop is big data
+hello big data
