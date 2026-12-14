@@ -1,0 +1,6 @@
+01,dev,romantic
+02,kgf,action
+03,comali,comedy
+04,lisa,horror
+05,coco,comedy
+06,june,comedy
